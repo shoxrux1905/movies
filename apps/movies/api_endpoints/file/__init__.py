@@ -1,0 +1,1 @@
+from .fileDetail.serializers import *
